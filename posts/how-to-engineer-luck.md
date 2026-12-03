@@ -1,7 +1,7 @@
 ---
 title: How to Engineer Luck
 created: 2025-10-28
-modified: 2026-09-03
+modified: 2026-12-02
 authors: George Mack
 category: Essay
 ---
@@ -58,9 +58,9 @@ Thought Experiment:
 8. **Delete the scoreboard**
 
 	> Most people have a relationship scoreboard. My score versus your score. When I do something for you, I get points. When you do something for me, you get points.
-	> 
+	>
 	> This creates two problems. First, most scoreboards stay stuck at 0:0 because both people are waiting for the other to give first. Second, the scoreboard assumes relationships are zero-sum—a fixed pie where if you get a bigger slice, I get less. If the score is 6:5 in their favor, I feel like I’m losing -1, when I’m actually +5. 
-	> 
+	>
 	> Luck engineers delete the scoreboard. <mark>Give aggressively, give early, give without permission. The pie isn’t fixed—it expands when you give freely.</mark>
 
 9. **Reverse prison advice**
