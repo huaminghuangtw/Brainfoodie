@@ -1,9 +1,7 @@
 ---
-title: The Practical and Spiritual Journey to Our Highest Potential
+title: 靈性成長之旅：成為最高能量跟最好頻率的自己
 created: 2026-12-17
-
 modified: 2026-12-17
-
 authors: Ariel Niu
 category: Podcast
 ---
