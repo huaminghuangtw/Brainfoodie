@@ -1,7 +1,7 @@
 ---
 title: I lost my wife to cancer last month
 created: 2026-12-21
-modified: 2026-12-21
+modified: 2026-12-22
 authors: Erik Newton
 category: Essay
 ---
@@ -12,4 +12,4 @@ category: Essay
 
 > I’m pretty sure this depth of love is available to anyone. Everyone deserves it (because frankly, no one deserves anything). The key to this kind of love is necessarily different for everyone. I only know one way: <mark>complete surrender to the inevitable death of yourself and those you love</mark>.
 
-[^1]: 人類所有的煩惱，都是人際關係的煩惱。
+[^1]: 所有人類的煩惱，都是人際關係的煩惱。
