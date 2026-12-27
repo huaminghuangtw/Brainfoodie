@@ -4,6 +4,7 @@ created: 2026-05-25
 modified: 2026-09-03
 authors: Pico Iyer
 category: TED Talk
+cover: "https://i.ytimg.com/vi/3m6dV7Xo3Vc/maxresdefault.jpg"
 ---
 
 [[2:51](https://youtu.be/3m6dV7Xo3Vc?t=2m51s)]

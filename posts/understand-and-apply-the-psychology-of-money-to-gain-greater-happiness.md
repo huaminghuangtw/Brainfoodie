@@ -4,6 +4,7 @@ created: 2025-12-11
 modified: 2026-09-03
 authors: Morgan Housel
 category: Podcast
+cover: "https://i.ytimg.com/vi/z5W74QC3v2I/maxresdefault.jpg"
 ---
 
 [24:29](https://youtu.be/z5W74QC3v2I?t=24m29s)

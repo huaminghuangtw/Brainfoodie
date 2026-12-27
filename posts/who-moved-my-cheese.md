@@ -4,6 +4,7 @@ created: 2026-07-20
 modified: 2026-09-03
 authors: Spencer Johnson
 category: Book
+cover: "https://books.google.com/books/publisher/content/images/frontcover/GRdQDwAAQBAJ?fife=w800-h1200"
 ---
 
 > Old beliefs do not lead you to new cheese.

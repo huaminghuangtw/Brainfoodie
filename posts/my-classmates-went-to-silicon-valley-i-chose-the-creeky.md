@@ -6,6 +6,7 @@ authors:
   - 小魚
   - 楊理博
 category: YouTube Video
+cover: "https://i.ytimg.com/vi/Ut2TzpquOVQ/maxresdefault.jpg"
 ---
 
 <https://youtu.be/Ut2TzpquOVQ>

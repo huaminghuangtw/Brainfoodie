@@ -4,6 +4,7 @@ created: 2025-12-02
 modified: 2026-09-03
 authors: 鏡山悅子
 category: Book
+cover: "https://books.google.com/books/publisher/content/images/frontcover/k5VYEQAAQBAJ?fife=w800-h1200"
 ---
 
 # 真正的蔬菜不綠

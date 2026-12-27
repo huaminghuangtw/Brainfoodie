@@ -4,6 +4,7 @@ created: 2026-10-05
 modified: 2026-10-05
 authors: 中野崇
 category: Book
+cover: "https://books.google.com/books/publisher/content/images/frontcover/-lH7EQAAQBAJ?fife=w800-h1200"
 ---
 
 > 對該卸力的部位用力，該用力的部位卻無法好好用力。 [^1]

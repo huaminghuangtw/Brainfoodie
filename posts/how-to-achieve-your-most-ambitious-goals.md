@@ -4,6 +4,7 @@ created: 2026-04-09
 modified: 2026-09-03
 authors: Stephen Duneier
 category: TED Talk
+cover: "https://i.ytimg.com/vi/TQMbvJNRpLE/maxresdefault.jpg"
 ---
 
 [[01:18](https://youtu.be/TQMbvJNRpLE?t=78)] Achieving ambitious goals is more about the approach to problem-solving and decision-making, rather than innate talent.

@@ -4,6 +4,7 @@ created: 2026-10-23
 modified: 2026-11-22
 authors: Jonathan Haidt
 category: Speech
+cover: "https://i.ytimg.com/vi/2hITZpxhdYs/maxresdefault.jpg"
 ---
 
 > [Treasure your attention.](https://youtu.be/2hITZpxhdYs?t=4m15s)

@@ -4,6 +4,7 @@ created: 2026-11-18
 modified: 2026-11-22
 authors: Pavel Tsatsouline
 category: Podcast
+cover: "https://i.ytimg.com/vi/UGshHR1OjJ8/maxresdefault.jpg"
 ---
 
 <https://youtu.be/UGshHR1OjJ8>

@@ -6,6 +6,7 @@ modified: 2026-12-06
 
 authors: Elon Musk
 category: YouTube Video
+cover: "https://i.ytimg.com/vi/zIwLWfaAg-8/maxresdefault.jpg"
 ---
 
 <https://youtu.be/zIwLWfaAg-8>

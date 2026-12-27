@@ -4,6 +4,7 @@ created: 2026-06-24
 modified: 2026-11-22
 authors: 瓦基
 category: Podcast
+cover: "https://i.ytimg.com/vi/C9tj_E6aRDI/maxresdefault.jpg"
 ---
 
 <https://youtu.be/C9tj_E6aRDI>

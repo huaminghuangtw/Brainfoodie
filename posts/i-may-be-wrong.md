@@ -5,6 +5,7 @@ modified: 2026-12-15
 
 authors: Björn Natthiko Lindeblad
 category: Book
+cover: "https://books.google.com/books/publisher/content/images/frontcover/i9OlEAAAQBAJ?fife=w800-h1200"
 ---
 
 1. 將緊握的拳頭鬆開吧！[^1]

@@ -4,6 +4,7 @@ created: 2025-11-28
 modified: 2026-09-03
 authors: Emily Liu
 category: Book
+cover: "https://books.google.com/books/publisher/content/images/frontcover/Ha7HEAAAQBAJ?fife=w800-h1200"
 ---
 
 # Work 不等於 Job，工作不等於職業

@@ -4,6 +4,7 @@ created: 2026-07-02
 modified: 2026-11-11
 authors: Haruki Murakami
 category: Book
+cover: "https://books.google.com/books/publisher/content/images/frontcover/DBMm0F3tUbQC?fife=w800-h1200"
 ---
 
 ![](https://media.huam.ing/image/44a6af7208969dae99635a6dc404ffa7.webp)

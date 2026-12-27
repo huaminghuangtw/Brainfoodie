@@ -4,6 +4,7 @@ created: 2026-07-04
 modified: 2026-11-22
 authors: Jason Fried
 category: Podcast
+cover: "https://i.ytimg.com/vi/BdDCtMA1gSw/maxresdefault.jpg"
 ---
 
 <https://youtu.be/BdDCtMA1gSw>

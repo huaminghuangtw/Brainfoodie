@@ -4,6 +4,7 @@ created: 2026-11-22
 modified: 2026-11-22
 authors: 黃士豪
 category: Podcast
+cover: "https://i.ytimg.com/vi/Bf8JCZxwR6w/maxresdefault.jpg"
 ---
 
 <https://youtu.be/y2e0PfyQLdw>

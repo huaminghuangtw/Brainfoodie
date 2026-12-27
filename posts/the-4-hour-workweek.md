@@ -4,6 +4,7 @@ created: 2026-05-30
 modified: 2026-09-03
 authors: Tim Ferriss
 category: Book
+cover: "https://books.google.com/books/publisher/content/images/frontcover/cvWMEAAAQBAJ?fife=w800-h1200"
 ---
 
 # Income Autopilot

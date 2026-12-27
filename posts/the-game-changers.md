@@ -4,6 +4,7 @@ created: 2025-12-13
 modified: 2026-11-24
 authors: James Wilks
 category: Documentary
+cover: "https://image.tmdb.org/t/p/w500/eufF3xEif5EZ1gTjdubw3KWh9xU.jpg"
 ---
 
 <https://youtu.be/u52tAWH1Yys>

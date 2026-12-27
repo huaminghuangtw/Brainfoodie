@@ -6,6 +6,7 @@ authors:
   - Robert Kiyosaki
   - Sharon Lechter
 category: Book
+cover: "https://books.google.com/books/publisher/content/images/frontcover/Cx6aDwAAQBAJ?fife=w800-h1200"
 ---
 
 > The secret of winners is that failure inspires winning; thus, they’re not afraid of losing. Repeating Fran Tarkenton’s quote, “[Winning means being unafraid to lose.](https://www.goodreads.com/quotes/8707636-winning-means-being-unafraid-to-lose)” People like Fran Tarkenton are not afraid of losing, because they know who they are. They hate losing, so they know that losing will only inspire them to become better. There is a big difference between _hating losing_ and _being afraid to lose_.

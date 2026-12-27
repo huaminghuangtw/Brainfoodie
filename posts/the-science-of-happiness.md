@@ -4,6 +4,7 @@ created: 2026-09-07
 modified: 2026-12-23
 authors: Arthur Brooks
 category: Podcast
+cover: "https://i.ytimg.com/vi/dA5OmuP8vTQ/maxresdefault.jpg"
 ---
 
 <https://youtu.be/dA5OmuP8vTQ>

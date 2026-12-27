@@ -4,6 +4,7 @@ created: 2026-05-30
 modified: 2026-09-16
 authors: 劉軒
 category: TED Talk
+cover: "https://i.ytimg.com/vi/_ZiEoH_Z5qk/maxresdefault.jpg"
 ---
 
 # Key Moments

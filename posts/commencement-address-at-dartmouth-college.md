@@ -4,6 +4,7 @@ created: 2026-09-11
 modified: 2026-11-22
 authors: Roger federer
 category: Speech
+cover: "https://i.ytimg.com/vi/pqWUuYTcG-o/maxresdefault.jpg"
 ---
 
 In the 2024-06-09 Commencement Address at [Dartmouth College](https://www.google.com/search?q=Dartmouth+College) [^1], Roger Federer shared his three “[tennis lessons](https://youtu.be/pqWUuYTcG-o?t=5m51s)”:

@@ -4,6 +4,7 @@ created: 2026-09-16
 modified: 2026-09-18
 authors: Henry David Thoreau
 category: Book
+cover: "https://books.google.com/books/publisher/content/images/frontcover/HJq-EAAAQBAJ?fife=w800-h1200"
 ---
 
 > 相對於文明中的自由與文化，我想為自然說句話，為絕對的自由和野性發聲。**我不想將人類視為社會的一分子，我想將人類視為棲居大自然的生物，屬於大自然不可或缺的一部分**。

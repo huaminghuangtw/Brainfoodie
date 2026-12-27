@@ -4,6 +4,7 @@ created: 2026-12-10
 modified: 2026-12-10
 authors: Jennifer Wallace
 category: Book
+cover: "https://books.google.com/books/publisher/content/images/frontcover/QHSdEAAAQBAJ?fife=w800-h1200"
 ---
 
 > [!note] 社會把「幸福」窄化成「成功」的高風險競賽，父母的焦慮隨之轉嫁給孩子，孩子只能把自我價值外包給評價。於是，虛假自我取代真實自我，連休息都成了一種罪惡感。

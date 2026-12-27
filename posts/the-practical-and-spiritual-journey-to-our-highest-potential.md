@@ -4,6 +4,7 @@ created: 2026-12-17
 modified: 2026-12-17
 authors: Ariel Niu
 category: Podcast
+cover: "https://i.ytimg.com/vi/LKRJlJJ1NPk/maxresdefault.jpg"
 ---
 
 <https://youtu.be/LKRJlJJ1NPk>

@@ -4,6 +4,7 @@ created: 2025-11-18
 modified: 2026-09-03
 authors: Naval Ravikant
 category: Podcast
+cover: "https://i.ytimg.com/vi/KyfUysrNaco/maxresdefault.jpg"
 ---
 
 [1:04](https://youtu.be/KyfUysrNaco?t=64s)

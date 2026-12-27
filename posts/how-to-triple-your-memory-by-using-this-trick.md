@@ -4,6 +4,7 @@ created: 2026-04-20
 modified: 2026-09-03
 authors: Ricardo Lieuw On
 category: TED Talk
+cover: "https://i.ytimg.com/vi/JsC9ZHi79jo/maxresdefault.jpg"
 ---
 
 This TEDx talk by Ricardo Lieuw On explores the “art of learning” and demonstrates a powerful visualization technique to significantly improve memory.

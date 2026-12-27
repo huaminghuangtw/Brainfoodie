@@ -4,6 +4,7 @@ created: 2026-10-19
 modified: 2026-10-19
 authors: Jeremy Lin
 category: YouTube Video
+cover: "https://i.ytimg.com/vi/3-mQO4c80B0/maxresdefault.jpg"
 ---
 
 > [1:04](https://youtu.be/3-mQO4c80B0?t=1m4s) If you struggle with anxiety, you are definitely not alone.

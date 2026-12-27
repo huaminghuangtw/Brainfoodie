@@ -4,6 +4,7 @@ created: 2026-10-03
 modified: 2026-10-03
 authors: Johnny Harris
 category: YouTube Video
+cover: "https://i.ytimg.com/vi/XXpqejgnaB0/maxresdefault.jpg"
 ---
 
 > [“It’s a very human ingredient called belief. This guy believes gold is valuable and so does this guy… If someone believes that gold is valuable and so does another person that belief turns metal into a system.”](https://youtu.be/XXpqejgnaB0?t=346s)

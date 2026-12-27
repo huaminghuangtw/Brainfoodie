@@ -4,6 +4,7 @@ created: 2026-02-14
 modified: 2026-09-03
 authors: 簡立峰
 category: Book
+cover: "https://books.google.com/books/publisher/content/images/frontcover/GgKFEQAAQBAJ?fife=w800-h1200"
 ---
 
 AI 不會取代人類，但懂得善用 AI 的人，將取代不懂運用 AI 的人。

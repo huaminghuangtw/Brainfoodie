@@ -6,6 +6,7 @@ modified: 2026-12-05
 
 authors: Michael Caine
 category: YouTube Video
+cover: "https://i.ytimg.com/vi/GAB89fOdA-I/maxresdefault.jpg"
 ---
 
 <https://youtu.be/GAB89fOdA-I>

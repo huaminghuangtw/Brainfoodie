@@ -4,6 +4,7 @@ created: 2026-12-12
 modified: 2026-12-12
 authors: 陳立飛
 category: Book
+cover: "https://books.google.com/books/publisher/content/images/frontcover/LHuJEQAAQBAJ?fife=w800-h1200"
 ---
 
 * 寫作，像是替大腦裝上天線，讓我們對世界更敏感，對生活更有洞察，也學會獨立思考。
