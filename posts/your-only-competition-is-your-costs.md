@@ -7,8 +7,6 @@ category: Podcast
 cover: "https://i.ytimg.com/vi/BdDCtMA1gSw/maxresdefault.jpg"
 ---
 
-<https://youtu.be/BdDCtMA1gSw>
-
 > Make stuff for yourself. There’s probably other people out there like you who want what you want and make it available to sell.
 
 > If you want to find great colors, look at a bird. Don’t look at a book. Look at a leaf. Look at the ocean. Go to a tide pool and just look at the colors.

@@ -9,8 +9,6 @@ category: YouTube Video
 cover: "https://i.ytimg.com/vi/zIwLWfaAg-8/maxresdefault.jpg"
 ---
 
-<https://youtu.be/zIwLWfaAg-8>
-
 > I am not trying to be anyone’s saviour, I’m trying to think about the future and not be sad.
 
 [37:42](https://youtu.be/zIwLWfaAg-8?t=37m42s)

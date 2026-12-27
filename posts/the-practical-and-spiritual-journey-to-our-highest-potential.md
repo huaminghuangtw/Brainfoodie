@@ -1,13 +1,11 @@
 ---
 title: 靈性成長之旅：成為最高能量跟最好頻率的自己
 created: 2026-12-17
-modified: 2026-12-17
+modified: 2026-12-27
 authors: Ariel Niu
 category: Podcast
 cover: "https://i.ytimg.com/vi/LKRJlJJ1NPk/maxresdefault.jpg"
 ---
-
-<https://youtu.be/LKRJlJJ1NPk>
 
 > [I am him inside and out, always here and now.](https://youtu.be/LKRJlJJ1NPk?t=28m30s)
 

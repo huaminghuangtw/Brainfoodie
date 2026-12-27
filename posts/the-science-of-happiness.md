@@ -7,8 +7,6 @@ category: Podcast
 cover: "https://i.ytimg.com/vi/dA5OmuP8vTQ/maxresdefault.jpg"
 ---
 
-<https://youtu.be/dA5OmuP8vTQ>
-
 > [The true master will be getting intrinsic enjoyment from the thing that he or she is doing.](https://youtu.be/dA5OmuP8vTQ?t=55m56s)
 
 > [Instead of adding brush strokes to the canvas of your life, start thinking of your life as a sculpture where you have to chip away.](https://youtu.be/dA5OmuP8vTQ?t=56m19s)

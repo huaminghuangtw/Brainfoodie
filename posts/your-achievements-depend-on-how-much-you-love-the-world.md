@@ -7,10 +7,6 @@ category: Podcast
 cover: "https://i.ytimg.com/vi/Bf8JCZxwR6w/maxresdefault.jpg"
 ---
 
-<https://youtu.be/y2e0PfyQLdw>
-
-<https://youtu.be/Bf8JCZxwR6w>
-
 > 財務「自由」→ 財務「自在」
 
 > 帶種一點：把每一堵「牆」都當成一道「門」。

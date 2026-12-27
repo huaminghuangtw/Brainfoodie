@@ -9,8 +9,6 @@ category: YouTube Video
 cover: "https://i.ytimg.com/vi/Ut2TzpquOVQ/maxresdefault.jpg"
 ---
 
-<https://youtu.be/Ut2TzpquOVQ>
-
 > 錢夠用以後，賺多少好像就沒太大差別了。
 
 > 你怎麼對待這片土地，最後都會回到你身上。[^1]

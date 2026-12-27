@@ -7,8 +7,6 @@ category: Podcast
 cover: "https://i.ytimg.com/vi/UGshHR1OjJ8/maxresdefault.jpg"
 ---
 
-<https://youtu.be/UGshHR1OjJ8>
-
 * Deliberate Relaxation
 	* Just _shake/vibrate your limbs (arms & legs)_ [^1]
 	* Be particularly aware of your _facial tension_

@@ -7,8 +7,6 @@ category: Documentary
 cover: "https://image.tmdb.org/t/p/w500/eufF3xEif5EZ1gTjdubw3KWh9xU.jpg"
 ---
 
-<https://youtu.be/u52tAWH1Yys>
-
 # [How to Eat Like A Game Changer?](https://gamechangersmovie.com)
 
 * Egg Substitutes

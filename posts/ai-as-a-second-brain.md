@@ -7,8 +7,6 @@ category: Podcast
 cover: "https://i.ytimg.com/vi/C9tj_E6aRDI/maxresdefault.jpg"
 ---
 
-<https://youtu.be/C9tj_E6aRDI>
-
 # AI 任務矩陣
 
 ![](https://media.huam.ing/image/99137f8bd2106a906cb161782515c6fc.webp)

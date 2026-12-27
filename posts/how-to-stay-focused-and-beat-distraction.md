@@ -7,8 +7,6 @@ category: Podcast
 cover: "https://i.ytimg.com/vi/GbKo6aSc5mU/maxresdefault.jpg"
 ---
 
-<https://youtu.be/GbKo6aSc5mU>
-
 > The only reason you become an actor, it’s said, is because you can’t do anything else. In many ways, this idea applies to book writing as well. For most authors, writing won’t be profitable—it’s not a good idea if your main goal is to make lots of money. Similarly, starting a company often follows this pattern. If you think a startup is your path to wealth, you’re likely just bad at math. <mark>Creative pursuits, whether writing or entrepreneurship, must come from a deeper place. You have to want the thing to exist so strongly that you’re willing to “birth” it into the world.</mark>
 >
 > This purpose-driven approach is essential. If you’re starting a company, do it because you want a specific product to exist—one that you personally want to use. The same applies to writing a book: <mark>write because you’re seeking an answer to a question, not because of what you already know. The most compelling writing often comes from curiosity rather than expertise. In other words, don’t write because you have all the answers; write because you want to discover them.</mark>

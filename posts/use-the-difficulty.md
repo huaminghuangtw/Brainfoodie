@@ -9,8 +9,6 @@ category: YouTube Video
 cover: "https://i.ytimg.com/vi/GAB89fOdA-I/maxresdefault.jpg"
 ---
 
-<https://youtu.be/GAB89fOdA-I>
-
 As a young actor, he was rehearsing a play when a chair got stuck in the door and blocked his entry into the scene.
 
 He turned to the director and said, “I’m sorry, sir, I can’t get in…there’s a chair there.”
