@@ -1,7 +1,7 @@
 ---
 title: 你的成就，取決於你有多愛這個世界
 created: 2026-11-22
-modified: 2026-11-22
+modified: 2026-12-27
 authors: 黃士豪
 category: Podcast
 cover: "https://i.ytimg.com/vi/Bf8JCZxwR6w/maxresdefault.jpg"
