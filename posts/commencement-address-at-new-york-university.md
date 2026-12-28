@@ -1,7 +1,7 @@
 ---
 title: Commencement Address at New York University
 created: 2026-10-23
-modified: 2026-11-22
+modified: 2026-12-27
 authors: Jonathan Haidt
 category: Speech
 cover: "https://i.ytimg.com/vi/2hITZpxhdYs/maxresdefault.jpg"
