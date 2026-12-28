@@ -1,7 +1,7 @@
 ---
 title: 如何找回夢寐以求的「好生活」？
 created: 2026-05-14
-modified: 2026-09-03
+modified: 2026-12-27
 authors: 楊士毅
 category: TED Talk
 cover: "https://i.ytimg.com/vi/_ziTd2w06xk/maxresdefault.jpg"
