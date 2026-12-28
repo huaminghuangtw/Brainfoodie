@@ -1,7 +1,7 @@
 ---
 title: The Science of Strength and the Art of Physical Performance
 created: 2026-11-18
-modified: 2026-11-22
+modified: 2026-12-27
 authors: Pavel Tsatsouline
 category: Podcast
 cover: "https://i.ytimg.com/vi/UGshHR1OjJ8/maxresdefault.jpg"
