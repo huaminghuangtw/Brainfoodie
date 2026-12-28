@@ -1,7 +1,7 @@
 ---
 title: 同學進矽谷，我選擇住溪谷
 created: 2026-12-11
-modified: 2026-12-12
+modified: 2026-12-27
 authors:
   - 小魚
   - 楊理博
