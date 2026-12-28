@@ -1,7 +1,7 @@
 ---
 title: Who Moved My Cheese?
 created: 2026-07-20
-modified: 2026-09-03
+modified: 2026-12-27
 authors: Spencer Johnson
 category: Book
 cover: "https://books.google.com/books/publisher/content/images/frontcover/GRdQDwAAQBAJ?fife=w800-h1200"
