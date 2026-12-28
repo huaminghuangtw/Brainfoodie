@@ -1,7 +1,7 @@
 ---
 title: The “Good Enough” Life Choice
 created: 2026-10-23
-modified: 2026-10-23
+modified: 2026-12-27
 authors: Derek Sivers
 category: TED Talk
 cover: "https://i.ytimg.com/vi/6aTaoGWjMvI/maxresdefault.jpg"
