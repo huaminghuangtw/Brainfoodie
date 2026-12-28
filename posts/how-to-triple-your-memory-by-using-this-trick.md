@@ -1,7 +1,7 @@
 ---
 title: How to Triple Your Memory by Using This Trick
 created: 2026-04-20
-modified: 2026-09-03
+modified: 2026-12-27
 authors: Ricardo Lieuw On
 category: TED Talk
 cover: "https://i.ytimg.com/vi/JsC9ZHi79jo/maxresdefault.jpg"
