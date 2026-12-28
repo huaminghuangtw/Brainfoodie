@@ -1,7 +1,7 @@
 ---
 title: Permission to Feel
 created: 2025-10-20
-modified: 2026-09-03
+modified: 2026-12-27
 authors: Marc Brackett
 category: Book
 cover: "https://books.google.com/books/publisher/content/images/frontcover/UIaaDwAAQBAJ?fife=w800-h1200"
