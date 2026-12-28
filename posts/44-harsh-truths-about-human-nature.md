@@ -1,7 +1,7 @@
 ---
 title: 44 Harsh Truths About Human Nature
 created: 2025-11-18
-modified: 2026-09-03
+modified: 2026-12-27
 authors: Naval Ravikant
 category: Podcast
 cover: "https://i.ytimg.com/vi/KyfUysrNaco/maxresdefault.jpg"
