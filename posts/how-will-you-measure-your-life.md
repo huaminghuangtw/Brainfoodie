@@ -1,7 +1,7 @@
 ---
 title: How Will You Measure Your Life?
 created: 2026-06-11
-modified: 2026-09-03
+modified: 2026-12-27
 authors: Clayton M. Christensen
 category: Book
 cover: "https://books.google.com/books/publisher/content/images/frontcover/MWa_DQAAQBAJ?fife=w800-h1200"
