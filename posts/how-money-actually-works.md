@@ -1,7 +1,7 @@
 ---
 title: How Money Actually Works
 created: 2026-10-03
-modified: 2026-10-03
+modified: 2026-12-27
 authors: Johnny Harris
 category: YouTube Video
 cover: "https://i.ytimg.com/vi/XXpqejgnaB0/maxresdefault.jpg"
