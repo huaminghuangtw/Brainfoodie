@@ -1,7 +1,7 @@
 ---
 title: Commencement Address at Dartmouth College
 created: 2026-09-11
-modified: 2026-11-22
+modified: 2026-12-27
 authors: Roger federer
 category: Speech
 cover: "https://i.ytimg.com/vi/pqWUuYTcG-o/maxresdefault.jpg"
