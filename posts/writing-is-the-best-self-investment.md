@@ -1,7 +1,7 @@
 ---
 title: 寫作，是最好的自我投資
 created: 2026-12-12
-modified: 2026-12-12
+modified: 2026-12-27
 authors: 陳立飛
 category: Book
 cover: "https://books.google.com/books/publisher/content/images/frontcover/LHuJEQAAQBAJ?fife=w800-h1200"
