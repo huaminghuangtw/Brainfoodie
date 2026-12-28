@@ -1,7 +1,7 @@
 ---
 title: I May Be Wrong
 created: 2026-12-15
-modified: 2026-12-15
+modified: 2026-12-27
 
 authors: Björn Natthiko Lindeblad
 category: Book
