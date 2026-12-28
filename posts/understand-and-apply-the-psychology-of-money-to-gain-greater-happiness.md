@@ -1,7 +1,7 @@
 ---
 title: Understand and Apply the Psychology of Money to Gain Greater Happiness
 created: 2025-12-11
-modified: 2026-09-03
+modified: 2026-12-27
 authors: Morgan Housel
 category: Podcast
 cover: "https://i.ytimg.com/vi/z5W74QC3v2I/maxresdefault.jpg"
