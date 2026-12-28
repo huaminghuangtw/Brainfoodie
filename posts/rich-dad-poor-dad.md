@@ -1,7 +1,7 @@
 ---
 title: Rich Dad Poor Dad
 created: 2026-10-26
-modified: 2026-12-17
+modified: 2026-12-27
 authors:
   - Robert Kiyosaki
   - Sharon Lechter
