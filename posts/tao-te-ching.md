@@ -1,7 +1,7 @@
 ---
 title: 道德經
 created: 2026-10-23
-modified: 2026-10-23
+modified: 2026-12-27
 authors: 老子
 category: Book
 cover: "https://books.google.com/books/publisher/content/images/frontcover/8EMnEgAAQBAJ?fife=w800-h1200"
