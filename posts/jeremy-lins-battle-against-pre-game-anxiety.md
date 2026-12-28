@@ -1,7 +1,7 @@
 ---
 title: Jeremy Lin’s Battle Against Pre-Game Anxiety
 created: 2026-10-19
-modified: 2026-10-19
+modified: 2026-12-27
 authors: Jeremy Lin
 category: YouTube Video
 cover: "https://i.ytimg.com/vi/3-mQO4c80B0/maxresdefault.jpg"
