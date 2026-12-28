@@ -1,7 +1,7 @@
 ---
 title: 很怕別人過得比我爽
 created: 2025-11-02
-modified: 2026-09-03
+modified: 2026-12-27
 authors: 蔡康永
 category: Podcast
 cover: "https://i.ytimg.com/vi/pDxi9MljStw/maxresdefault.jpg"
