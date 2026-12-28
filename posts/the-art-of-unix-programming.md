@@ -1,7 +1,7 @@
 ---
 title: The Art of Unix Programming
 created: 2026-09-03
-modified: 2026-09-03
+modified: 2026-12-27
 authors: Eric S. Raymond
 category: Book
 cover: "https://books.google.com/books/publisher/content/images/frontcover/H4q1t-jAcBIC?fife=w800-h1200"
