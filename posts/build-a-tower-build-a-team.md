@@ -1,7 +1,7 @@
 ---
 title: Build a Tower, Build a Team
 created: 2026-05-27
-modified: 2026-08-14
+modified: 2026-12-27
 authors: Tom Wujec
 category: TED Talk
 cover: "https://i.ytimg.com/vi/H0_yKBitO8M/hqdefault.jpg"
