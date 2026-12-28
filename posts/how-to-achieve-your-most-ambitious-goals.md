@@ -1,7 +1,7 @@
 ---
 title: How to Achieve Your Most Ambitious Goals
 created: 2026-04-09
-modified: 2026-09-03
+modified: 2026-12-27
 authors: Stephen Duneier
 category: TED Talk
 cover: "https://i.ytimg.com/vi/TQMbvJNRpLE/maxresdefault.jpg"
