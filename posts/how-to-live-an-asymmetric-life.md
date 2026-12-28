@@ -1,9 +1,10 @@
 ---
 title: How to Live an Asymmetric Life
 created: 2026-07-16
-modified: 2026-09-03
+modified: 2026-12-27
 authors: Graham Weaver
 category: Speech
+cover: https://i.ytimg.com/vi/dZxbVGhpEkI/maxresdefault.jpg
 ---
 
 # 1. Do hard things
