@@ -1,7 +1,7 @@
 ---
 title: 台灣 AI 大未來
 created: 2026-02-14
-modified: 2026-09-03
+modified: 2026-12-27
 authors: 簡立峰
 category: Book
 cover: "https://books.google.com/books/publisher/content/images/frontcover/GgKFEQAAQBAJ?fife=w800-h1200"
