@@ -1,7 +1,7 @@
 ---
 title: Walking
 created: 2026-09-16
-modified: 2026-09-18
+modified: 2026-12-27
 authors: Henry David Thoreau
 category: Book
 cover: "https://books.google.com/books/publisher/content/images/frontcover/HJq-EAAAQBAJ?fife=w800-h1200"
