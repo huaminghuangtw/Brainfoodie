@@ -1,9 +1,10 @@
 ---
 title: Mirka Federer Introduces Her Husband Roger Federer at ITHF Induction Ceremony
 created: 2026-09-11
-modified: 2026-09-11
+modified: 2026-12-27
 authors: Mirka Federer
 category: Speech
+cover: https://i.ytimg.com/vi/kanGmZDJcBA/maxresdefault.jpg
 ---
 
 Mirka Federer’s speech introducing her husband, Roger Federer, at the International Tennis Hall of Fame (ITHF) Induction Ceremony on August 29, 2026:
