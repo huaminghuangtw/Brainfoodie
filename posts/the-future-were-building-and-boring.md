@@ -2,7 +2,7 @@
 title: The future we’re building - and boring
 created: 2026-12-06
 
-modified: 2026-12-06
+modified: 2026-12-27
 
 authors: Elon Musk
 category: YouTube Video
