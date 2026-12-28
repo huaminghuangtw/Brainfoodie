@@ -1,7 +1,7 @@
 ---
 title: Titanic
 created: 2026-10-05
-modified: 2026-10-05
+modified: 2026-12-27
 category: Movie
 cover: "https://image.tmdb.org/t/p/w500/9xjZS2rlVxm8SFx8kPC3aIGCOYQ.jpg"
 ---
