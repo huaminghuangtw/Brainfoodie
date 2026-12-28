@@ -1,7 +1,7 @@
 ---
 title: 現在開始卸力訓練就不累
 created: 2026-10-05
-modified: 2026-10-05
+modified: 2026-12-27
 authors: 中野崇
 category: Book
 cover: "https://books.google.com/books/publisher/content/images/frontcover/-lH7EQAAQBAJ?fife=w800-h1200"
