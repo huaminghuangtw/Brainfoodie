@@ -1,7 +1,7 @@
 ---
 title: AI 第二大腦，工作的目的，人跟人的連結，你要拿 AI 省下來的時間做什麼？
 created: 2026-06-24
-modified: 2026-11-22
+modified: 2026-12-27
 authors: 瓦基
 category: Podcast
 cover: "https://i.ytimg.com/vi/C9tj_E6aRDI/maxresdefault.jpg"
