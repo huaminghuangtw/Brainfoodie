@@ -1,7 +1,7 @@
 ---
 title: How to Stay Focused and Beat Distraction
 created: 2025-12-13
-modified: 2026-11-22
+modified: 2026-12-27
 authors: Nir Eyal
 category: Podcast
 cover: "https://i.ytimg.com/vi/GbKo6aSc5mU/maxresdefault.jpg"
