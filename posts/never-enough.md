@@ -1,7 +1,7 @@
 ---
 title: 懸崖邊的學霸
 created: 2026-12-10
-modified: 2026-12-10
+modified: 2026-12-27
 authors: Jennifer Wallace
 category: Book
 cover: "https://books.google.com/books/publisher/content/images/frontcover/QHSdEAAAQBAJ?fife=w800-h1200"
