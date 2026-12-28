@@ -1,7 +1,7 @@
 ---
 title: The Little Prince
 created: 2026-04-15
-modified: 2026-10-22
+modified: 2026-12-27
 authors: Antoine de Saint-Exupéry
 category: Book
 cover: "https://books.google.com/books/publisher/content/images/frontcover/Tar-EAAAQBAJ?fife=w800-h1200"
