@@ -1,7 +1,7 @@
 ---
 title: Your Only Competition Is Your Costs
 created: 2026-07-04
-modified: 2026-11-22
+modified: 2026-12-27
 authors: Jason Fried
 category: Podcast
 cover: "https://i.ytimg.com/vi/BdDCtMA1gSw/maxresdefault.jpg"
