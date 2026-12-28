@@ -1,7 +1,7 @@
 ---
 title: What I Know for Sure
 created: 2026-05-03
-modified: 2026-09-03
+modified: 2026-12-27
 authors: Oprah Winfrey
 category: Book
 cover: "https://books.google.com/books/publisher/content/images/frontcover/jGfZAwAAQBAJ?fife=w800-h1200"
