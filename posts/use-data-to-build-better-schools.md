@@ -1,9 +1,10 @@
 ---
 title: Use Data to Build Better Schools
 created: 2026-06-10
-modified: 2026-09-03
+modified: 2026-12-30
 authors: Andreas Schleicher
 category: TED Talk
+cover: https://i.ytimg.com/vi/7Xmr87nsl74/maxresdefault.jpg
 ---
 
 > PISA’s strength doesn’t lie in telling you what you should do, but in telling you what everyone else is doing.
