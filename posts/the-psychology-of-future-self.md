@@ -1,9 +1,10 @@
 ---
 title: The Psychology of Future Self
 created: 2025-11-19
-modified: 2026-09-03
+modified: 2026-12-30
 authors: Dan Gilbert
 category: TED Talk
+cover: https://i.ytimg.com/vi/XNbaR54Gpj4/maxresdefault.jpg
 ---
 
 # [The End of History’Illusion](https://doi.org/10.1126/science.1229294)
