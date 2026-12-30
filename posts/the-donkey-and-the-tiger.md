@@ -1,11 +1,10 @@
 ---
 title: The Donkey & The Tiger
 created: 2026-06-22
-modified: 2026-09-03
+modified: 2026-12-30
 category: Parable
+cover: https://media.huam.ing/image/fcc1929f8c6044ff48bfbf8d5419907c.webp
 ---
-
-![](https://media.huam.ing/image/fcc1929f8c6044ff48bfbf8d5419907c.webp)
 
 > One day, a Donkey and a Tiger got into an argument over the color of the grass.
 > ​
