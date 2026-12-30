@@ -1,9 +1,10 @@
 ---
 title: 5 Hindrances to Self-Mastery
 created: 2026-09-14
-modified: 2026-09-14
+modified: 2026-12-30
 authors: Shi Heng Yi
 category: TED Talk
+cover: https://i.ytimg.com/vi/4-079YIasck/maxresdefault.jpg
 ---
 
 > The universal law of being successful and happy at the same time means finding the balance.
