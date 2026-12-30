@@ -1,12 +1,13 @@
 ---
 title: 當我們什麼都能做，還知道自己想做什麼嗎？
 created: 2026-12-01
-modified: 2026-12-05
+modified: 2026-12-30
 authors: Ryo Lu
 category: Speech
+cover: https://i.ytimg.com/vi/y9Sg--RDtks/maxresdefault.jpg
 ---
 
-<https://ryo.lu/journal/when-we-can-do-anything> [^1]
+> [!note] [Source](https://ryo.lu/journal/when-we-can-do-anything) [^1]
 
 > 我小的時候搬到加拿大，看到那台螢幕浮在半空中的蘋果電腦，我覺得，怎麼可能有這麼漂亮的東西？我當時買不起，就把自己的電腦改得像它。換圖示、換字體，研究那些讓人想舔的按鈕怎麼做。<mark>我不是先想成為設計師才做這些事。我只是喜歡，好奇，想靠近一點，想看看自己能不能也做出那種感覺</mark>。後來喜歡真的變成了工作，這很幸運。可以靠自己在意的事情工作，也可以遇到一群同樣在意的人。但慢慢地，好奇變成規劃，遊戲變成產出，品味變成了你必須替別人負責做出的決定。你越來越能回答「這有沒有價值」、「什麼時候能上線」，卻不一定還記得，<mark>當沒有人需要你做這些事的時候，你為什麼已經想做了</mark>。
 
