@@ -1,10 +1,8 @@
 ---
-title: 'Collection: Dalai Lama'
+title: "Collection: Dalai Lama"
 created: 2026-12-27
-
-modified: 2026-12-27
-
-authors: Dalai Lama
+modified: 2026-12-30
+authors: 達賴喇嘛
 category: People
 ---
 
