@@ -1,10 +1,13 @@
 ---
 title: Here’s to the Crazy Ones / Think Different
 created: 2026-01-30
-modified: 2026-09-03
+modified: 2026-12-30
 authors: Apple
 category: YouTube Video
+cover: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Apple_logo_Think_Different_vectorized.svg/1280px-Apple_logo_Think_Different_vectorized.svg.png
 ---
+
+# 不同凡響
 
 > Here’s to the crazy ones.
 >
