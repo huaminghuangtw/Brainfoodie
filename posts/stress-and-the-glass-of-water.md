@@ -1,8 +1,9 @@
 ---
 title: Stress & The Glass of Water
 created: 2026-05-25
-modified: 2026-09-03
+modified: 2026-12-30
 category: YouTube Video
+cover: https://i.ytimg.com/vi/RGTfEfVcMqA/sddefault.jpg
 ---
 
 Students: 8 ounces? 12 ounces? 16 ounces?
