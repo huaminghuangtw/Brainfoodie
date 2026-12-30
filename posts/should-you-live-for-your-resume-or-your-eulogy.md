@@ -1,9 +1,10 @@
 ---
 title: Should You Live for Your RéSumé or Your Eulogy?
 created: 2026-08-29
-modified: 2026-08-29
+modified: 2026-12-30
 authors: David Brooks
 category: TED Talk
+cover: https://i.ytimg.com/vi/MlLWTeApqIM/maxresdefault.jpg
 ---
 
 So I’ve been thinking about the difference between the **résumé virtues** and the **eulogy virtues**. The résumé virtues are the ones you put on your résumé, which are the skills you bring to the marketplace. The eulogy virtues are the ones that get mentioned in the eulogy, which are deeper: who are you, in your depth, what is the nature of your relationships, are you bold, loving, dependable, consistency? And most of us, including me, would say that the eulogy virtues are the more important of the virtues. But at least in my case, are they the ones that I think about the most? And the answer is no.
