@@ -1,12 +1,11 @@
 ---
 title: The Ground Was Cracking Beneath Me
 created: 2026-10-16
-modified: 2026-11-22
+modified: 2026-12-30
 authors: Eileen Gu
 category: Podcast
+cover: https://i.scdn.co/image/ab6772ab000015bed0d934f75e3dc0ea43438519
 ---
-
-<https://www.jayshetty.me/podcast/eileen-gu-the-ground-was-cracking-beneath-me>
 
 > [30:29] I train like I’ve never won, and I compete like I’ve never lost.
 
