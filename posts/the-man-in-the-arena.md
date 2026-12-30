@@ -1,9 +1,10 @@
 ---
 title: The Man in the Arena
 created: 2026-02-06
-modified: 2026-09-03
+modified: 2026-12-30
 authors: Theodore Roosevelt
 category: Speech
+cover: https://i.ytimg.com/vi/A311CnTjfos/maxresdefault.jpg
 ---
 
 An [excerpt](https://www.presidency.ucsb.edu/documents/address-the-sorbonne-paris-france-citizenship-republic) from Theodore Roosevelt’s speech “[Citizenship in a Republic](https://en.wikipedia.org/wiki/Citizenship_in_a_Republic)” on April 23, 1910, in Paris, France:
