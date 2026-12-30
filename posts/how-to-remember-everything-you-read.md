@@ -1,9 +1,10 @@
 ---
 title: How to Remember Everything You Read
 created: 2026-06-05
-modified: 2026-09-03
+modified: 2026-12-30
 authors: Justin Sung
 category: YouTube Video
+cover: https://i.ytimg.com/vi/okHkUIW46ks/maxresdefault.jpg
 ---
 
 > When it comes to remembering and applying information, it’s less about how much **goes** in, and more about how much **stays** in.
