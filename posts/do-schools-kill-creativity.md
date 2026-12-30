@@ -1,9 +1,10 @@
 ---
 title: Do Schools Kill Creativity?
 created: 2025-10-27
-modified: 2026-09-03
+modified: 2026-12-30
 authors: Sir Ken Robinson
 category: TED Talk
+cover: https://i.ytimg.com/vi/iG9CE55wbtY/hqdefault.jpg
 ---
 
 > My contention is that creativity now is as important in education as literacy, and we should treat it with the same status.
