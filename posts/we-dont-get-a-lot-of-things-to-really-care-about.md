@@ -1,9 +1,10 @@
 ---
 title: We don’t get a lot of things to really care about
 created: 2026-04-23
-modified: 2026-10-03
+modified: 2026-12-30
 authors: Pig (2021 movie)
 category: Excerpt
+cover: https://i.ytimg.com/vi/p-AiTHogbcc/maxresdefault.jpg
 ---
 
 > They’re not real; you get that, right? None of it is real. The critics aren’t real. The customers aren’t real. Because _this_ isn’t real. You aren’t real.
