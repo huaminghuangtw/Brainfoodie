@@ -1,9 +1,10 @@
 ---
 title: The Science Behind Dramatically Better Conversations
 created: 2025-10-25
-modified: 2026-09-03
+modified: 2026-12-30
 authors: Charles Duhigg
 category: TED Talk
+cover: https://i.ytimg.com/vi/K_RSZC0s8a4/maxresdefault.jpg
 ---
 
 We tend to think of a discussion as **one** conversation. But, in fact, each discussion contains **many** conversations.
