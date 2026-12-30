@@ -1,12 +1,11 @@
 ---
 title: C.S. Lewis’s Advice to a Young Writer
 created: 2026-04-23
-modified: 2026-09-03
+modified: 2026-12-30
 authors: C. S. Lewis
 category: Letter
+cover: https://media.huam.ing/image/aba1327477fc9f7649866df08a5874a7.webp
 ---
-
-![](https://media.huam.ing/image/aba1327477fc9f7649866df08a5874a7.webp)
 
 1. Turn off the radio.
 2. Read all the good books you can, and avoid nearly all magazines.
