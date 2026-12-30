@@ -1,9 +1,10 @@
 ---
 title: How to Remember Your Life
 created: 2026-05-27
-modified: 2026-09-03
+modified: 2026-12-30
 authors: Johnny Harris
 category: YouTube Video
+cover: https://web.archive.org/web/20221120122341if_/https://i.ytimg.com/vi/GLy4VKeYxD4/maxresdefault.jpg
 ---
 
 * **The Digital Photography Paradox [[04:12](https://youtu.be/GLy4VKeYxD4?t=252)]**: Discusses how having thousands of unorganized photos sitting on a smartphone often means we never actually look at them or properly process the memories.
