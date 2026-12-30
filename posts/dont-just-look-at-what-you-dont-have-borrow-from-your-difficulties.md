@@ -1,9 +1,10 @@
 ---
 title: 別只看「沒有」，向你的困境借東西
 created: 2026-05-14
-modified: 2026-09-03
+modified: 2026-12-30
 authors: 許榮宏
 category: TED Talk
+cover: https://i.ytimg.com/vi/j_t0XlFoCjU/maxresdefault.jpg
 ---
 
 > 如果你想要跟別人不一樣，就要懂的跟「沒有」借東西。去問你的產品沒有什麼？你的服務沒有什麼？你的行銷沒有什麼？你的記者會沒有什麼？這樣，你就可以做出跟別人不一樣的東西。
