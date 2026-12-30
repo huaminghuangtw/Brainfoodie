@@ -1,12 +1,9 @@
 ---
 title: 商業週刊第 2001 期：AI 時代繼續快樂！芬蘭戰法
 created: 2026-11-26
-modified: 2026-11-26
+modified: 2026-12-30
 category: Magazine
----
-
-![](https://media.huam.ing/image/972e987d2fb53d9f5712a131f948afaa.webp)
-
+cover: https://media.huam.ing/image/b9063474a551adc376a5605b6bf41aac.webp
 ---
 
 [Elements of AI](https://www.elementsofai.com/) 是赫爾辛基大學 [Teemu Roos](https://www.google.com/search?q=Teemu+Roos) 教授與教育科技新創 MinnaLearn 合開的免費線上 AI 入門課。
