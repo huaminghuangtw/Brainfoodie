@@ -1,9 +1,10 @@
 ---
 title: At Dawn
 created: 2026-02-06
-modified: 2026-09-03
-authors: Marcus Aurelius, Meditations, Book V (5), §1
+modified: 2026-12-30
+authors: Marcus Aurelius
 category: Excerpt
+cover: https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1421618636i/30659.jpg
 ---
 
 > At dawn, when you have trouble getting out of bed, tell yourself: “I have to go to work—as a human being. What do I have to complain of, if I’m going to do what I was born for— the things I was brought into the world to do? Or is this what I was created for? To huddle under the blankets and stay warm?
@@ -19,3 +20,5 @@ category: Excerpt
 > You don’t love yourself enough. Or you’d love your nature too, and what it demands of you. People who love what they do wear themselves down doing it, they even forget to wash or eat. Do you have less respect for your own nature than the engraver does for engraving, the dancer for the dance, the miser for money or the social climber for status? When they’re really possessed by what they do, they’d rather stop eating and sleeping than give up practicing their arts.
 >
 > Is helping others less valuable to you? Not worth your effort?
+>
+> — Marcus Aurelius, Meditations, Book V (5), §1
